@@ -69,6 +69,7 @@ async function main() {
   }
 
   // 3.2. Call getUserProfile();
+  getUserProfile();
 
   // 5. Is in client ?
 }
@@ -91,6 +92,12 @@ function getEnviroment() {
 
 async function getUserProfile() {
   // 3.1. Get basic profile
+  const profile = await liff.getProfile();
+  pictureUrl.src = profile.pictureUrl;
+  userId.append(profile.userId);
+  displayName.append(profile.displayName);
+  statusMessage.append(profile.statusMessage);
+
   // 4. Get email
 }
 
